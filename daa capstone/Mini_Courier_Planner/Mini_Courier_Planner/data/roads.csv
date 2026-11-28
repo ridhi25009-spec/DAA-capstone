@@ -1,0 +1,16 @@
+from,to,distance
+Depot,Market,4
+Depot,Hospital,7
+Depot,School,5
+Depot,Library,8
+Depot,Station,3
+Market,Hospital,3
+Market,School,2
+Market,Library,6
+Market,Station,4
+Hospital,School,4
+Hospital,Library,3
+Hospital,Station,6
+School,Library,3
+School,Station,5
+Library,Station,4

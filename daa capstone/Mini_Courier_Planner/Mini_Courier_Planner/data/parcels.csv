@@ -1,0 +1,7 @@
+id,destination,weight,priority,deadline
+P01,Market,4,90,2
+P02,Hospital,6,100,1
+P03,School,3,70,3
+P04,Library,5,60,4
+P05,Station,2,80,2
+P06,Market,3,50,5
